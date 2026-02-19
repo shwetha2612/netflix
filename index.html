@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix – Watch TV Shows Online, Watch Movies Online</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo" aria-label="Netflix Home">NETFLIX</a>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#">TV Shows</a></li>
+        <li><a href="#">Movies</a></li>
+        <li><a href="#">New & Popular</a></li>
+        <li><a href="#">My List</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="login.html" class="nav-signin">Sign In</a>
+        <button type="button" class="icon-btn" aria-label="Search">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Notifications">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+        </button>
+        <div class="avatar">
+          <span>U</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-backdrop">
+        <img id="hero-backdrop" src="" alt="" />
+        <div class="hero-gradient"></div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title" id="hero-title">Loading...</h1>
+        <p class="hero-overview" id="hero-overview"></p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-play">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Play
+          </button>
+          <button type="button" class="btn btn-info">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+            More Info
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="rows">
+      <div class="row" data-row="trending">
+        <h2 class="row-title">Trending Now</h2>
+        <div class="row-slider">
+          <div class="row-content" id="row-trending"></div>
+        </div>
+      </div>
+      <div class="row" data-row="popular">
+        <h2 class="row-title">Popular on Netflix</h2>
+        <div class="row-slider">
+          <div class="row-content" id="row-popular"></div>
+        </div>
+      </div>
+      <div class="row" data-row="top-rated">
+        <h2 class="row-title">Top Rated</h2>
+        <div class="row-slider">
+          <div class="row-content" id="row-top-rated"></div>
+        </div>
+      </div>
+      <div class="row" data-row="now-playing">
+        <h2 class="row-title">Now Playing in Theatres</h2>
+        <div class="row-slider">
+          <div class="row-content" id="row-now-playing"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
